@@ -7,7 +7,7 @@
  * iptables rules to block these IP addresses. It optionally uses Tor for
  * anonymous data fetching.
  * 
- * Author: Nejib BEN AHMED
+ * Author: Nejib
  */
 
 function getJsonData($url) {

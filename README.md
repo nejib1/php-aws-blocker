@@ -60,7 +60,7 @@ To tackle this problem, I developed a PHP script that automatically retrieves th
 
 ## Author
 
-**Nejib BEN AHMED**
+**Nejib**
 
 ## License
 
